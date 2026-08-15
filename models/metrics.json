@@ -1,0 +1,8 @@
+{
+  "mae": 2.171,
+  "rmse": 2.697,
+  "r2": 0.9353,
+  "n_train": 368,
+  "n_test": 93,
+  "model_type": "RandomForestRegressor"
+}
